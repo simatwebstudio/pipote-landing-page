@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pipote — Ristorante Pizzeria a Bra | Pizza nel forno a legna</title>
+  <meta name="description" content="Ristorante Pizzeria Pipote a Bra (CN). Pizza tradizionale cotta nel forno a legna, impasto leggero e digeribile, cucina autentica. Prenota il tuo tavolo: 0172 431532.">
+  <link rel="icon" type="image/png" href="assets/12-logo-1781458804258-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="fh-nav-sm">
+    <a class="fh-nav-sm__brand" href="#top">
+      <img src="assets/12-logo-1781458804258-logo.png" width="44" height="44" alt="Logo Pipote">
+      <span>Pipote</span>
+    </a>
+    <ul class="fh-nav-sm__links">
+      <li><a href="#menu">Menù</a></li>
+      <li><a href="#galleria">Galleria</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+      <li><a href="#dove-siamo">Dove siamo</a></li>
+    </ul>
+    <a class="fh-nav-sm__cta" href="tel:+390172431532">Prenota</a>
+  </nav>
+
+  <span id="top"></span>
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="fh-hero-pt reveal" id="home">
+    <div class="fh-hero-pt__inner">
+      <div class="fh-hero-pt__text">
+        <span class="fh-hero-pt__eyebrow">Forno a legna · Bra (CN)</span>
+        <h1 class="fh-hero-pt__title">La vera pizza nel forno a legna</h1>
+        <p class="fh-hero-pt__sub">Da Pipote l'impasto è leggero e digeribile, la cucina autentica e l'accoglienza quella di sempre. Il posto giusto per una serata in famiglia o tra amici, nel cuore di Bra.</p>
+        <div class="fh-hero-pt__actions">
+          <a class="fh-hero-pt__cta" href="tel:+390172431532">Prenota un tavolo</a>
+          <a class="fh-hero-pt__link" href="#menu">Scopri il menù</a>
+        </div>
+      </div>
+      <div class="fh-hero-pt__media">
+        <span class="fh-hero-pt__ring" aria-hidden="true"></span>
+        <img src="assets/11-hero-1781728281797-pizzaconlogodietro.jpg" width="868" height="1200" alt="Pizza appena sfornata da Pipote davanti all'insegna al neon del locale">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. MENU COMPACT ============ -->
+  <section class="fh-menu-cp reveal" id="menu">
+    <div class="fh-menu-cp__inner">
+      <header class="fh-menu-cp__head">
+        <span class="fh-menu-cp__eyebrow">Le nostre proposte</span>
+        <h2 class="fh-menu-cp__title">Le specialità della casa</h2>
+        <p class="fh-menu-cp__intro">Una selezione di ciò che amiamo di più. Dai gli antipasti alle nostre pizze speciali, tutto preparato con prodotti del territorio.</p>
+      </header>
+
+      <!-- Selezione sempre visibile -->
+      <div class="fh-menu-cp__group">
+        <h3 class="fh-menu-cp__cat">I più richiesti</h3>
+        <ul class="fh-menu-cp__list">
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Pizza Pipote</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, carciofini, olive, acciughe, prosciutto crudo</span><span class="fh-menu-cp__price">10,00</span></li>
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Pizza Frutti di Mare</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, frutti di mare</span><span class="fh-menu-cp__price">10,00</span></li>
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Porcini &amp; Salsiccia di Bra</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, funghi porcini, salsiccia di Bra</span><span class="fh-menu-cp__price">9,50</span></li>
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Tajarin al ragù di salsiccia di Bra</span><span class="fh-menu-cp__desc">pasta fresca, primo della tradizione</span><span class="fh-menu-cp__price">8,00</span></li>
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Polpo e patate</span><span class="fh-menu-cp__desc">antipasto di mare</span><span class="fh-menu-cp__price">12,00</span></li>
+          <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Gnocco fritto con salumi</span><span class="fh-menu-cp__desc">antipasto della casa</span><span class="fh-menu-cp__price">9,00</span></li>
+        </ul>
+      </div>
+
+      <!-- Menù completo (espandibile) -->
+      <div class="fh-menu-cp__full" id="menu-full" hidden>
+        <div class="fh-menu-cp__group">
+          <h3 class="fh-menu-cp__cat">Antipasti</h3>
+          <ul class="fh-menu-cp__list">
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Gnocco fritto con salumi</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">9,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Vitello tonnato</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">8,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Prosciutto crudo e mozzarella di bufala</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Polpo e patate</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">12,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Guazzetto di mare</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">12,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Cozze alla livornese</span><span class="fh-menu-cp__desc">con il pomodoro</span><span class="fh-menu-cp__price">8,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Insalata di mare</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">12,00</span></li>
+          </ul>
+        </div>
+        <div class="fh-menu-cp__group">
+          <h3 class="fh-menu-cp__cat">Primi</h3>
+          <ul class="fh-menu-cp__list">
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Gnocchi ai formaggi</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">8,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Ravioli burro e salvia / ragù di salsiccia di Bra</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">8,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Tajarin al ragù di salsiccia di Bra</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">8,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Spaghetti alla mediterranea</span><span class="fh-menu-cp__desc">pachino, spada e olive</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Penne panna e salmone</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">9,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Spaghetti ai frutti di mare</span><span class="fh-menu-cp__desc"></span><span class="fh-menu-cp__price">12,00</span></li>
+          </ul>
+        </div>
+        <div class="fh-menu-cp__group">
+          <h3 class="fh-menu-cp__cat">Pizze speciali</h3>
+          <ul class="fh-menu-cp__list">
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Anna</span><span class="fh-menu-cp__desc">mozzarella, pom. fresco, salmone fuori cottura</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Frutti di Mare</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, frutti di mare</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Pipote</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, carciofini, olive, acciughe, prosc. crudo</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Primavera</span><span class="fh-menu-cp__desc">mozzarella, pom. fresco, stracchino, rucola, grana</span><span class="fh-menu-cp__price">9,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Bresaola</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, bresaola, rucola, grana</span><span class="fh-menu-cp__price">9,50</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Parmigiana</span><span class="fh-menu-cp__desc">mozzarella, melanzane grigliate, pom. fresco, grana</span><span class="fh-menu-cp__price">9,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Mauro</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, pom. fresco, stracchino, rucola, grana, prosc. crudo</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Samantha</span><span class="fh-menu-cp__desc">pom, mozz, melanzane, zucchine, champignons, salamino, gorgonzola</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Porcini &amp; Salsiccia</span><span class="fh-menu-cp__desc">pom, mozzarella, funghi porcini, salsiccia di Bra</span><span class="fh-menu-cp__price">9,50</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Tirolese</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, champignons, panna, speck</span><span class="fh-menu-cp__price">9,50</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">UFO</span><span class="fh-menu-cp__desc">pom, mozz, prosciutto, champignons, carciofini, würstel, salamino piccante, gorgo, uovo</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Friarielli &amp; Salsiccia</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, friarielli e salsiccia di Bra</span><span class="fh-menu-cp__price">9,50</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Strudel Carlo</span><span class="fh-menu-cp__desc">mozzarella, rucola, pom. fresco, gorgonzola</span><span class="fh-menu-cp__price">9,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Treviso</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, radicchio, salsiccia di Bra, porcini</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Sfiziosa</span><span class="fh-menu-cp__desc">pomodoro, mozzarella, scamorza, speck, noci</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Strudel Bruno</span><span class="fh-menu-cp__desc">mozzarella, friarielli, salsiccia di Bra, scamorza</span><span class="fh-menu-cp__price">10,00</span></li>
+            <li class="fh-menu-cp__row"><span class="fh-menu-cp__name">Norvegese</span><span class="fh-menu-cp__desc">mozzarella, panna, zucchine, salmone</span><span class="fh-menu-cp__price">10,00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <button class="fh-menu-cp__toggle" type="button" aria-expanded="false" aria-controls="menu-full">Vedi tutto il menù</button>
+    </div>
+  </section>
+
+  <!-- ============ 3. GALLERY MOSAIC ============ -->
+  <section class="fh-gal-mo reveal" id="galleria">
+    <div class="fh-gal-mo__inner">
+      <header class="fh-gal-mo__head">
+        <span class="fh-gal-mo__eyebrow">Il nostro locale</span>
+        <h2 class="fh-gal-mo__title">Un'atmosfera da vivere</h2>
+      </header>
+      <div class="fh-gal-mo__grid">
+        <figure class="fh-gal-mo__cell"><img src="assets/09-gallery-1781728404436-gallery1.jpeg" width="678" height="381" alt="La sala interna del ristorante Pipote, apparecchiata e accogliente" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. CONTACT CTA ============ -->
+  <section class="fh-con-ct reveal" id="contatti">
+    <div class="fh-con-ct__inner">
+      <span class="fh-con-ct__eyebrow">Ti aspettiamo</span>
+      <h2 class="fh-con-ct__title">Prenota il tuo tavolo da Pipote</h2>
+      <p class="fh-con-ct__text">Pizza nel forno a legna, cucina autentica e l'accoglienza di sempre. Chiamaci per riservare il tuo posto: il modo più semplice per assicurarti una serata da noi.</p>
+      <div class="fh-con-ct__actions">
+        <a class="fh-con-ct__btn" href="tel:+390172431532">Chiama 0172 431532</a>
+        <a class="fh-con-ct__btn fh-con-ct__btn--ghost" href="https://www.facebook.com/RistorantePizzeriaPipote/" target="_blank" rel="noopener">Seguici su Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. LOCATION ============ -->
+  <section class="fh-loc-io reveal" id="dove-siamo">
+    <div class="fh-loc-io__inner">
+      <div class="fh-loc-io__info">
+        <h2 class="fh-loc-io__title">Dove siamo</h2>
+        <p class="fh-loc-io__addr">Via Senatore Giovanni Sartori, 29<br>12042 Bra (CN)</p>
+        <ul class="fh-loc-io__hours">
+          <li><span>Lunedì</span><span>Chiuso</span></li>
+          <li><span>Martedì – Venerdì</span><span>12:00–14:30 · 19:00–23:00</span></li>
+          <li><span>Sabato</span><span>12:00–14:30 · 19:00–23:30</span></li>
+          <li><span>Domenica</span><span>12:00–14:30 · 19:00–23:00</span></li>
+        </ul>
+        <a class="fh-loc-io__cta" href="tel:+390172431532">Chiama per prenotare</a>
+      </div>
+      <div class="fh-loc-io__map">
+        <iframe
+          title="Mappa: Ristorante Pizzeria Pipote, Via Sartori 29, Bra"
+          src="https://www.google.com/maps?q=Pizzeria+Pipote+Via+Senatore+Giovanni+Sartori+29+Bra&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. FOOTER ============ -->
+  <footer class="fh-ft-cl">
+    <div class="fh-ft-cl__grid">
+      <div class="fh-ft-cl__brand">
+        <h3>Pipote</h3>
+        <p>Ristorante Pizzeria a Bra. Pizza tradizionale nel forno a legna, impasto leggero e cucina autentica.</p>
+        <div class="fh-ft-cl__social">
+          <a href="https://www.facebook.com/RistorantePizzeriaPipote/" target="_blank" rel="noopener" aria-label="Facebook"><span>Fb</span></a>
+          <a href="#" aria-label="Instagram"><span>Ig</span></a>
+        </div>
+      </div>
+      <div class="fh-ft-cl__col">
+        <h4>Contatti</h4>
+        <p>Via Senatore Giovanni Sartori, 29 — 12042 Bra (CN)</p>
+        <p><a href="tel:+390172431532">0172 431532</a></p>
+        <p><a href="mailto:info@pizzeriapipote.it">info@pizzeriapipote.it</a></p>
+      </div>
+      <div class="fh-ft-cl__col">
+        <h4>Orari</h4>
+        <ul>
+          <li><span>Lunedì</span><span>Chiuso</span></li>
+          <li><span>Mar–Ven</span><span>12–14:30 · 19–23</span></li>
+          <li><span>Sabato</span><span>12–14:30 · 19–23:30</span></li>
+          <li><span>Domenica</span><span>12–14:30 · 19–23</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fh-ft-cl__legal">© 2026 Ristorante Pizzeria Pipote · P.IVA 01234567890 · Tutti i diritti riservati</div>
+  </footer>
+
+  <!-- ============ 7. FLOATING CALL ============ -->
+  <a class="fh-fl-cl" href="tel:+390172431532" aria-label="Chiama Pipote">
+    <span class="fh-fl-cl__icon" aria-hidden="true"></span><span class="fh-fl-cl__label">Chiama</span>
+  </a>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="fh-lightbox" id="lightbox" hidden>
+    <button class="fh-lightbox__close" type="button" aria-label="Chiudi">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
