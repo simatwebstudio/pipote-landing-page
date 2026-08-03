@@ -3,42 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pipote — Ristorante Pizzeria a Bra | Pizza nel forno a legna</title>
-  <meta name="description" content="Ristorante Pizzeria Pipote a Bra (CN). Pizza tradizionale cotta nel forno a legna, impasto leggero e digeribile, cucina autentica. Prenota il tuo tavolo: 0172 431532.">
-  <link rel="icon" type="image/png" href="assets/12-logo-1781458804258-logo.png">
+  <title>Ristorante Pizzeria Pipote a Bra | Pizza e cucina</title>
+  <meta name="description" content="Pipote è il ristorante pizzeria di Bra con pizza cotta nel forno a legna e cucina autentica. Scopri il menu e prenota al numero 0172 431532.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0D0F15">
+  <link rel="canonical" href="https://simatwebstudio.github.io/pipote-landing-page/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Ristorante Pizzeria Pipote">
+  <meta property="og:title" content="Ristorante Pizzeria Pipote a Bra">
+  <meta property="og:description" content="Pizza cotta nel forno a legna, cucina autentica e sapori di casa nel cuore di Bra.">
+  <meta property="og:url" content="https://simatwebstudio.github.io/pipote-landing-page/">
+  <meta property="og:image" content="https://simatwebstudio.github.io/pipote-landing-page/assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg">
+  <meta property="og:image:alt" content="Pizza di Pipote appena sfornata">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ristorante Pizzeria Pipote a Bra">
+  <meta name="twitter:description" content="Pizza cotta nel forno a legna, cucina autentica e sapori di casa nel cuore di Bra.">
+  <meta name="twitter:image" content="https://simatwebstudio.github.io/pipote-landing-page/assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg">
+
+  <link rel="icon" type="image/png" href="assets/images/12-logo-1781458804258-logo.png">
+  <link rel="apple-touch-icon" href="assets/images/12-logo-1781458804258-logo.png">
+  <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://simatwebstudio.github.io/pipote-landing-page/#restaurant",
+    "name": "Ristorante Pizzeria Pipote",
+    "legalName": "IL MIRTILLO DI PREKA ELIFRED",
+    "taxID": "04196070041",
+    "url": "https://simatwebstudio.github.io/pipote-landing-page/",
+    "image": "https://simatwebstudio.github.io/pipote-landing-page/assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg",
+    "telephone": "+39 0172 431532",
+    "email": "pizzeriapipote2026@gmail.com",
+    "servesCuisine": ["Pizza", "Cucina italiana"],
+    "menu": "https://simatwebstudio.github.io/pipote-landing-page/assets/downloads/Menu_Pipote.pdf",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Senatore Giovanni Sartori, 29",
+      "postalCode": "12042",
+      "addressLocality": "Bra",
+      "addressRegion": "CN",
+      "addressCountry": "IT"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "19:00",
+      "closes": "21:30"
+    }],
+    "sameAs": [
+      "https://www.facebook.com/RistorantePizzeriaPipote/",
+      "https://www.instagram.com/pizzeria_pipote"
+    ]
+  }
+  </script>
 </head>
-<body>
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 
   <!-- ============ NAVBAR ============ -->
-  <nav class="fh-nav-sm">
-    <a class="fh-nav-sm__brand" href="#top">
-      <img src="assets/12-logo-1781458804258-logo.png" width="44" height="44" alt="Logo Pipote">
-      <span>Pipote</span>
-    </a>
-    <ul class="fh-nav-sm__links">
-      <li><a href="#menu">Menù</a></li>
-      <li><a href="#galleria">Galleria</a></li>
-      <li><a href="#contatti">Contatti</a></li>
-      <li><a href="#dove-siamo">Dove siamo</a></li>
-    </ul>
-    <a class="fh-nav-sm__cta" href="tel:+390172431532">Prenota</a>
-  </nav>
+  <header class="site-header">
+    <nav class="fh-nav-sm" aria-label="Navigazione principale">
+      <a class="fh-nav-sm__brand" href="#top">
+        <img decoding="async" src="assets/images/12-logo-1781458804258-logo.png" width="44" height="44" alt="Logo Pipote">
+        <span>Pipote</span>
+      </a>
+      <button class="fh-nav-sm__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Apri il menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="fh-nav-sm__links" id="primary-navigation">
+        <li><a href="#menu">Menù</a></li>
+        <li><a href="#galleria">Galleria</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+        <li><a href="#dove-siamo">Dove siamo</a></li>
+      </ul>
+      <a class="fh-nav-sm__cta" href="tel:+390172431532">Prenota</a>
+    </nav>
+  </header>
 
-  <span id="top"></span>
+  <main id="main-content">
 
   <!-- ============ 1. VIDEO HERO ============ -->
   <section class="fh-hero-vd" id="home">
-    <video class="fh-hero-vd__video" autoplay muted loop playsinline preload="metadata" poster="assets/11-hero-1781728281797-pizzaconlogodietro.jpg" aria-hidden="true" tabindex="-1">
-      <source src="assets/FornoPizze.mp4" type="video/mp4">
+    <video class="fh-hero-vd__video" autoplay muted loop playsinline preload="metadata" poster="assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/videos/FornoPizze.mp4" type="video/mp4">
     </video>
     <span class="fh-hero-vd__overlay" aria-hidden="true"></span>
 
     <div class="fh-hero-vd__content">
-      <img class="fh-hero-vd__mark" src="assets/12-logo-1781458804258-logo.png" width="92" height="92" alt="" aria-hidden="true">
+      <img decoding="async" class="fh-hero-vd__mark" src="assets/images/12-logo-1781458804258-logo.png" width="92" height="92" alt="" aria-hidden="true">
       <span class="fh-hero-vd__eyebrow">Ristorante · Pizzeria · Bra</span>
       <h1 class="fh-hero-vd__title">Pipote</h1>
       <p class="fh-hero-vd__text">Pizza nel forno a legna, cucina autentica e sapori di casa nel cuore di Bra.</p>
@@ -66,13 +127,13 @@
       <div class="fh-dish-cr__viewport" tabindex="0" role="region" aria-label="Foto dei piatti, scorri orizzontalmente">
         <div class="fh-dish-cr__track">
           <figure class="fh-dish-cr__slide">
-            <img src="assets/Piatto1.png" width="1086" height="1448" alt="Pizza con prosciutto crudo, burrata e olive" loading="lazy">
+            <img decoding="async" src="assets/images/Piatto1.png" width="1086" height="1448" alt="Pizza con prosciutto crudo, burrata e olive" loading="lazy">
           </figure>
           <figure class="fh-dish-cr__slide">
-            <img src="assets/Piatto2.png" width="1086" height="1448" alt="Pizza appena sfornata servita nel locale Pipote" loading="lazy">
+            <img decoding="async" src="assets/images/Piatto2.png" width="1086" height="1448" alt="Pizza appena sfornata servita nel locale Pipote" loading="lazy">
           </figure>
           <figure class="fh-dish-cr__slide">
-            <img src="assets/Piatto3.png" width="1086" height="1448" alt="Focaccia con bresaola, rucola, burrata, pomodorini e cipolla rossa" loading="lazy">
+            <img decoding="async" src="assets/images/Piatto3.png" width="1086" height="1448" alt="Focaccia con bresaola, rucola, burrata, pomodorini e cipolla rossa" loading="lazy">
           </figure>
         </div>
       </div>
@@ -169,7 +230,7 @@
           <h3>Consulta il menu completo</h3>
           <p>Apri il PDF con focacce, tutte le pizze, primi, secondi, contorni, dolci, bevande e birre artigianali.</p>
         </div>
-        <a class="fh-menu-nw__pdf-link" href="assets/Menu_Pipote.pdf" target="_blank" rel="noopener">Apri il menu in PDF <span aria-hidden="true">↗</span></a>
+        <a class="fh-menu-nw__pdf-link" href="assets/downloads/Menu_Pipote.pdf" target="_blank" rel="noopener">Apri il menu in PDF <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -187,9 +248,9 @@
       </header>
 
       <div class="fh-int-fd__stage" aria-label="Gli interni del ristorante Pipote" aria-live="off">
-        <img class="fh-int-fd__slide is-active" src="assets/Interno1.png" width="1086" height="1448" alt="Sala principale del ristorante Pipote con i tavoli apparecchiati" loading="lazy">
-        <img class="fh-int-fd__slide" src="assets/Interno2.png" width="1086" height="1448" alt="Dettaglio della sala e della parete dedicata all'amore per il cibo" loading="lazy">
-        <img class="fh-int-fd__slide" src="assets/Interno3.png" width="1086" height="1448" alt="Il bancone e la sala del ristorante Pipote" loading="lazy">
+        <img decoding="async" class="fh-int-fd__slide is-active" src="assets/images/Interno1.png" width="1086" height="1448" alt="Sala principale del ristorante Pipote con i tavoli apparecchiati" loading="lazy">
+        <img decoding="async" class="fh-int-fd__slide" src="assets/images/Interno2.png" width="1086" height="1448" alt="Dettaglio della sala e della parete dedicata all'amore per il cibo" loading="lazy">
+        <img decoding="async" class="fh-int-fd__slide" src="assets/images/Interno3.png" width="1086" height="1448" alt="Il bancone e la sala del ristorante Pipote" loading="lazy">
       </div>
     </div>
   </section>
@@ -254,6 +315,10 @@
       <div class="fh-loc-io__info">
         <h2 class="fh-loc-io__title">Dove siamo</h2>
         <p class="fh-loc-io__addr">Via Senatore Giovanni Sartori, 29<br>12042 Bra (CN)</p>
+        <p class="fh-loc-io__status" data-open-status aria-live="polite">
+          <span class="fh-loc-io__status-dot" aria-hidden="true"></span>
+          <span data-open-status-text>Verifica degli orari in corso…</span>
+        </p>
         <ul class="fh-loc-io__hours">
           <li><span>Lunedì</span><span>Chiuso</span></li>
           <li><span>Martedì – Domenica</span><span>19:00–21:30</span></li>
@@ -261,20 +326,22 @@
         <a class="fh-loc-io__cta" href="tel:+390172431532">Chiama per prenotare</a>
       </div>
       <div class="fh-loc-io__map">
-        <iframe
-          title="Mappa: Ristorante Pizzeria Pipote, Via Sartori 29, Bra"
-          src="https://www.google.com/maps?q=Pizzeria+Pipote+Via+Senatore+Giovanni+Sartori+29+Bra&output=embed"
-          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <a class="fh-loc-io__map-link" href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20Pipote%20Via%20Senatore%20Giovanni%20Sartori%2029%20Bra" target="_blank" rel="noopener noreferrer" aria-label="Apri la posizione di Pizzeria Pipote in Google Maps">
+          <span class="fh-loc-io__map-button">Apri Maps <span aria-hidden="true">↗</span></span>
+          <img src="assets/images/mappa-pipote.png" width="402" height="300" alt="Mappa con la posizione della Pizzeria Pipote in Via Senatore Giovanni Sartori a Bra" loading="lazy" decoding="async">
+        </a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ============ 6. FOOTER ============ -->
   <footer class="site-footer">
     <div class="footer-container footer__grid">
       <div class="footer__brand-column">
         <a class="footer-brand" href="#top">
-          <img src="assets/12-logo-1781458804258-logo.png" width="150" height="150" alt="">
+          <img loading="lazy" decoding="async" src="assets/images/12-logo-1781458804258-logo.png" width="150" height="150" alt="">
           <span>Pipote</span>
         </a>
         <p>Ristorante pizzeria a Bra. Pizza nel forno a legna, cucina autentica e accoglienza di casa.</p>
@@ -297,16 +364,20 @@
 
       <div class="footer__legal-column">
         <h2>Dati attività</h2>
-        <p><span>Attività</span>Ristorante Pizzeria Pipote</p>
-        <p><span>Partita IVA</span>01234567890</p>
+        <p><span>Ragione sociale</span>IL MIRTILLO DI PREKA ELIFRED</p>
+        <p><span>Partita IVA</span>04196070041</p>
         <p><span>Sede</span>Via Senatore Giovanni Sartori, 29, 12042 Bra (CN)</p>
         <p><span>Email</span>pizzeriapipote2026@gmail.com</p>
       </div>
     </div>
 
     <div class="footer-container footer-bottom">
-      <p>© 2026 Ristorante Pizzeria Pipote. Tutti i diritti riservati.</p>
-      <a href="#top">Torna su</a>
+      <p>© 2026 IL MIRTILLO DI PREKA ELIFRED. Tutti i diritti riservati.</p>
+      <div class="footer-bottom__links">
+        <a href="legal/privacy.html">Privacy</a>
+        <a href="legal/cookie.html">Cookie</a>
+        <a href="#top">Torna su</a>
+      </div>
     </div>
   </footer>
 

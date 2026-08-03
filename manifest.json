@@ -1,0 +1,19 @@
+{
+  "name": "Ristorante Pizzeria Pipote",
+  "short_name": "Pipote",
+  "description": "Ristorante pizzeria a Bra con pizza cotta nel forno a legna e cucina italiana.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E8DDCC",
+  "theme_color": "#0D0F15",
+  "icons": [
+    {
+      "src": "assets/images/12-logo-1781458804258-logo.png",
+      "sizes": "640x640",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

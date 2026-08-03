@@ -1,0 +1,15 @@
+# Dipendenze e sistema
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Ispezione/QA
+_inspection/
+
+# File locali e output di sviluppo
+*.log
+.env
+.env.*
+.idea/
+.vscode/
+dist/

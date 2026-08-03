@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simatwebstudio.github.io/pipote-landing-page/sitemap.xml
