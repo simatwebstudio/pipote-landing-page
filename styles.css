@@ -127,12 +127,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--color-olive);outlin
 .fh-hero-vd{
   position:relative;isolation:isolate;display:grid;place-items:center;
   min-height:clamp(640px,100svh,900px);overflow:hidden;
-  background:var(--color-graphite);color:var(--color-ivory);
+  background:var(--color-graphite) url("assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg") center/cover no-repeat;
+  color:var(--color-ivory);
 }
 .fh-hero-vd__video{
   position:absolute;inset:0;z-index:-3;width:100%;height:100%;
-  object-fit:cover;object-position:center;
+  object-fit:cover;object-position:center;opacity:0;pointer-events:none;
+  transition:opacity .35s ease;
 }
+.fh-hero-vd__video.is-playing{opacity:1}
 .fh-hero-vd__overlay{
   position:absolute;inset:0;z-index:-2;
   background:
@@ -413,12 +416,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--color-olive);outlin
    6. CONTACT CTA
    ========================================================= */
 .fh-con-ct{
-  background:
-    linear-gradient(color-mix(in srgb,var(--color-graphite) 86%,transparent),color-mix(in srgb,var(--color-graphite) 92%,transparent)),
-    url("assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg") center/cover fixed;
+  position:relative;isolation:isolate;overflow:hidden;background:var(--color-graphite);
   color:var(--color-on-dark);
   padding:clamp(56px,8vw,120px) clamp(20px,6vw,80px);text-align:center;
 }
+.fh-con-ct::before,.fh-con-ct::after{content:"";position:absolute;inset:0;pointer-events:none}
+.fh-con-ct::before{z-index:-2;background:url("assets/images/11-hero-1781728281797-pizzaconlogodietro.jpg") center/cover no-repeat}
+.fh-con-ct::after{z-index:-1;background:linear-gradient(color-mix(in srgb,var(--color-graphite) 86%,transparent),color-mix(in srgb,var(--color-graphite) 92%,transparent))}
 .fh-con-ct__inner{max-width:var(--maxw);margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:14px}
 .fh-con-ct__eyebrow{font-family:var(--font-body);text-transform:uppercase;letter-spacing:.3em;font-size:12px;font-weight:600;color:var(--color-secondary)}
 .fh-con-ct__title{font-family:var(--font-display);font-weight:700;font-size:clamp(30px,4.4vw,56px);margin:0;max-width:22ch}
@@ -529,6 +533,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--color-olive);outlin
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
-  .fh-hero-vd__cta,.fh-con-ct__btn,.fh-dish-cr__arrow,.fh-dish-cr__dots button,.fh-int-fd__slide,.fh-int-fd__progress span,.fh-loc-io__map-link img,.fh-loc-io__map-button{transition:none}
-  .fh-con-ct{background-attachment:scroll}
+  .fh-hero-vd__video,.fh-hero-vd__cta,.fh-con-ct__btn,.fh-dish-cr__arrow,.fh-dish-cr__dots button,.fh-int-fd__slide,.fh-int-fd__progress span,.fh-loc-io__map-link img,.fh-loc-io__map-button{transition:none}
 }

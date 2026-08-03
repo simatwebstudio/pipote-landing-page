@@ -100,19 +100,42 @@
     var heroVideo = document.querySelector('.fh-hero-vd__video');
     if (!heroVideo) { return; }
 
+    heroVideo.muted = true;
+    heroVideo.defaultMuted = true;
+    heroVideo.autoplay = true;
+    heroVideo.playsInline = true;
+    heroVideo.setAttribute('muted', '');
+    heroVideo.setAttribute('playsinline', '');
+    heroVideo.setAttribute('webkit-playsinline', '');
+
+    function showVideo() {
+      heroVideo.classList.add('is-playing');
+    }
+
+    function showPoster() {
+      heroVideo.classList.remove('is-playing');
+    }
+
     function playHeroVideo() {
+      if (document.hidden) { return; }
       var playback = heroVideo.play();
       if (playback && typeof playback.catch === 'function') {
-        playback.catch(function () {});
+        playback.then(showVideo).catch(showPoster);
       }
     }
 
-    if (reduceMotion) {
-      heroVideo.pause();
-      return;
-    }
-
+    heroVideo.addEventListener('playing', showVideo);
+    heroVideo.addEventListener('pause', showPoster);
+    heroVideo.addEventListener('error', showPoster);
+    heroVideo.addEventListener('canplay', playHeroVideo, { once: true });
     playHeroVideo();
+
+    /* iOS in risparmio energetico può bloccare l'autoplay: il primo gesto riprova. */
+    ['touchstart', 'pointerdown', 'keydown'].forEach(function (eventName) {
+      document.addEventListener(eventName, playHeroVideo, { once: true, passive: eventName !== 'keydown' });
+    });
+
+    window.addEventListener('pageshow', playHeroVideo);
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) { heroVideo.pause(); } else { playHeroVideo(); }
     });
