@@ -8,6 +8,7 @@ Sito vetrina statico in HTML, CSS e JavaScript vanilla per il Ristorante Pizzeri
 - `styles.css`: palette, layout responsive e componenti del sito.
 - `script.js`: menu mobile, carosello, slideshow, video e stato di apertura.
 - `assets/images/`: immagini pubblicate; le schermate originali delle recensioni sono in `assets/images/reviews/`.
+- `assets/icons/` e `favicon.ico`: favicon, icona Apple Touch e icone PWA derivate dal logo Pipote.
 - `assets/fonts/`: font variabili WOFF2 Fraunces e Inter, con relative licenze OFL.
 - `assets/videos/`: video locale della hero.
 - `assets/downloads/`: menu completo in PDF.
@@ -40,7 +41,7 @@ Il file `CNAME` configura il dominio personalizzato per GitHub Pages.
 
 ## Orari e stato in tempo reale
 
-Gli orari visualizzati sono martedì–domenica, 19:00–21:30; lunedì chiuso. La funzione `isOpen()` in `script.js` calcola lo stato nel fuso `Europe/Rome`. Ogni variazione degli orari va riportata sia nell'HTML sia in JavaScript e nei dati strutturati.
+Gli orari visualizzati sono martedì–domenica, 19:00–23:30; lunedì chiuso. La funzione `isOpen()` in `script.js` calcola lo stato nel fuso `Europe/Rome`. Ogni variazione degli orari va riportata sia nell'HTML sia in JavaScript e nei dati strutturati.
 
 ## Servizi esterni e privacy
 

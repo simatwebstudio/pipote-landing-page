@@ -516,20 +516,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--color-olive);outlin
 }
 .site-footer .footer__legal-column a{display:inline;color:var(--color-on-dark-muted);text-decoration-thickness:1px;text-underline-offset:4px}
 .site-footer .footer-bottom{
-  display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px;
   padding:22px 0 30px;border-top:1px solid color-mix(in srgb,var(--color-ivory) 12%,transparent);
-  color:var(--color-on-dark-muted);
+  color:color-mix(in srgb,var(--color-olive) 72%,var(--color-ivory));
 }
 .site-footer .footer-bottom p,.site-footer .footer-bottom a{
-  margin:0;color:var(--color-on-dark-muted);font-size:12px;font-weight:600;
+  margin:0;color:inherit;font-size:12px;font-weight:600;
 }
 .site-footer .footer-bottom a{text-decoration-thickness:1px;text-underline-offset:4px}
-.site-footer .footer-bottom__links{display:flex;flex-wrap:wrap;gap:16px}
+.site-footer .footer-bottom__privacy{justify-self:center}
+.site-footer .footer-credit{justify-self:end;text-align:right}
 @media(min-width:700px){.site-footer .footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1000px){
   .site-footer .footer__grid{grid-template-columns:minmax(0,1.55fr) minmax(8rem,.8fr) minmax(10rem,1fr) minmax(0,1.55fr)}
 }
-@media(max-width:520px){.site-footer .footer-bottom{flex-direction:column}}
+@media(max-width:700px){
+  .site-footer .footer-bottom{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px}
+  .site-footer .footer-bottom__privacy,.site-footer .footer-credit{justify-self:center;text-align:center}
+}
 
 /* =========================================================
    PAGINE INFORMATIVE E 404

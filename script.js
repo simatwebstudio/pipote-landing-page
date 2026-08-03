@@ -22,7 +22,7 @@
   /** Restituisce true durante l'orario di apertura, nel fuso Europe/Rome. */
   function isOpen(date) {
     var now = getRomeTime(date || new Date());
-    return now.weekday !== 'Mon' && now.minutes >= 19 * 60 && now.minutes < (21 * 60) + 30;
+    return now.weekday !== 'Mon' && now.minutes >= 19 * 60 && now.minutes < (23 * 60) + 30;
   }
 
   window.isOpen = isOpen;
@@ -38,7 +38,7 @@
       var message;
 
       if (open) {
-        message = 'Aperto ora · fino alle 21:30';
+        message = 'Aperto ora · fino alle 23:30';
       } else if (now.weekday === 'Mon') {
         message = 'Chiuso ora · riapre martedì alle 19:00';
       } else if (now.minutes < 19 * 60) {
