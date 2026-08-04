@@ -13,3 +13,6 @@ _inspection/
 .idea/
 .vscode/
 dist/
+assets/qr-codes/qr-grigio.png
+assets/qr-codes/qr-menu.png
+assets/qr-codes/qr-pizzeriapipote.png
